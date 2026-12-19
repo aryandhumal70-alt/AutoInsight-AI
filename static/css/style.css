@@ -279,3 +279,9 @@
         font-size: 30px;
     }
 }
+.input-hint {
+    display: block;
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
